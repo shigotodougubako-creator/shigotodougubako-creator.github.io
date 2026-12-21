@@ -16,6 +16,15 @@ h2{font-size:20px;margin:36px 0 14px;display:flex;align-items:center;gap:8px}h2:
 .game img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}.game div{padding:14px 16px}.game b{font-size:16px}.game p{color:#7a6a55;font-size:13px;line-height:1.6;margin:6px 0 0}
 .note{text-align:center;color:#7a6a55;margin-top:18px;font-size:14px}
 footer{text-align:center;margin-top:44px;color:#a08b6d;font-size:13px}footer a{color:#b06a00;font-weight:bold;text-decoration:none}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.hero,.card,.game{animation:fadeUp .7s ease both}
+.card{animation-delay:.15s}.game:nth-child(1){animation-delay:.25s}.game:nth-child(2){animation-delay:.4s}
+.hero .icon{display:inline-block;animation:floaty 3s ease-in-out infinite}
+.game img{transition:transform .4s}.game:hover img{transform:scale(1.05)}
+.game{overflow:hidden}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 <main>
 <div class="hero"><div class="icon">🧰</div><h1>しごと道具箱</h1>
@@ -30,7 +39,6 @@ footer{text-align:center;margin-top:44px;color:#a08b6d;font-size:13px}footer a{c
 <div class="games">
 <a class="game" href="games/manin-press/"><img src="assets/manin.png" alt="満員なので乗れません"><div><b>満員なので乗れません</b><p>満員なのに乗り込もうとする人を押し出す</p></div></a>
 <a class="game" href="games/hikari-ojisan/"><img src="assets/hikari.webp" alt="光のぶつかりおじさん"><div><b>光のぶつかりおじさん</b><p>一般客を避けてぶつかりおじさんにぶつかる</p></div></a>
-<a class="game" href="games/touch-lab/"><img src="assets/touch.webp" alt="無限に気持ちいい"><div><b>無限に気持ちいい。</b><p>プチプチ・角栓・毛抜き…フィジェット9種</p></div></a>
 </div>
 <p class="note">完全無料、登録不要でブラウザですぐ遊べます。</p>
 
