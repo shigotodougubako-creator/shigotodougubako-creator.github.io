@@ -1,0 +1,47 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>しごと道具箱</title>
+<meta name="description" content="小さなお店・ハンドメイド作家のための業務テンプレートと、日常のイライラ解消バカゲー置き場。">
+<meta property="og:title" content="しごと道具箱"><meta property="og:description" content="業務テンプレートとバカゲー置き場"><meta property="og:image" content="https://shigotodougubako-creator.github.io/assets/booth-header.png">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:"Hiragino Kaku Gothic ProN",system-ui,sans-serif;background:linear-gradient(180deg,#fff8ec,#fdf1dc);color:#2b2b2b}
+main{max-width:680px;margin:0 auto;padding:40px 18px 56px}
+.hero{text-align:center;padding:28px 0 8px}.hero .icon{font-size:52px}.hero h1{font-size:38px;margin:8px 0;letter-spacing:2px}.hero p{color:#7a6a55;line-height:1.8}
+h2{font-size:20px;margin:36px 0 14px;display:flex;align-items:center;gap:8px}h2:after{content:"";flex:1;height:2px;background:#f0ddba;border-radius:2px}
+.card{background:#fff;border-radius:20px;padding:18px;box-shadow:0 6px 24px #b98a3a22;transition:transform .2s}.card:hover{transform:translateY(-3px)}
+.card img{width:100%;border-radius:14px;display:block}
+.btn{display:inline-block;background:linear-gradient(180deg,#ffd94d,#ffce39);color:#222;font-weight:bold;padding:12px 22px;border-radius:999px;text-decoration:none;box-shadow:0 4px 0 #d9a800;margin-top:12px}
+.btn:active{transform:translateY(2px);box-shadow:0 2px 0 #d9a800}
+.games{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:520px){.games{grid-template-columns:1fr}}
+.game{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 6px 24px #b98a3a22;text-decoration:none;color:inherit;transition:transform .2s}.game:hover{transform:translateY(-3px)}
+.game img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}.game div{padding:14px 16px}.game b{font-size:16px}.game p{color:#7a6a55;font-size:13px;line-height:1.6;margin:6px 0 0}
+.note{text-align:center;color:#7a6a55;margin-top:18px;font-size:14px}
+footer{text-align:center;margin-top:44px;color:#a08b6d;font-size:13px}footer a{color:#b06a00;font-weight:bold;text-decoration:none}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.hero,.card,.game{animation:fadeUp .7s ease both}
+.card{animation-delay:.15s}.game:nth-child(1){animation-delay:.25s}.game:nth-child(2){animation-delay:.4s}.game:nth-child(3){animation-delay:.55s}
+.hero .icon{display:inline-block;animation:floaty 3s ease-in-out infinite}
+.game img{transition:transform .4s}.game:hover img{transform:scale(1.05)}
+.game{overflow:hidden}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<main>
+<div class="hero"><div class="icon">🧰</div><h1>しごと道具箱</h1>
+<p>小さなお店・ハンドメイド作家のための業務テンプレートと、<br>日常のイライラ解消バカゲー置き場。</p></div>
+
+<h2>BOOTHショップ</h2>
+<div class="card"><a href="https://shigotodougubako.booth.pm/"><img src="assets/booth-header.png" alt="しごと道具箱 BOOTH"></a>
+<p>在庫管理・原価計算・委託販売・確定申告準備のExcelテンプレート（無料版あり）</p>
+<a class="btn" href="https://shigotodougubako.booth.pm/">BOOTHを見る</a></div>
+
+<h2>🎮 つくったゲーム</h2>
+<div class="games">
+<a class="game" href="games/touch-lab/"><img src="assets/touch.webp" alt="無限に気持ちいい。"><div><b>無限に気持ちいい。</b><p>プチプチ・角栓・毛抜き…フィジェット9種を無限に触れる</p></div></a>
+<a class="game" href="games/manin-press/"><img src="assets/manin.png" alt="満員なので乗れません"><div><b>満員なので乗れません</b><p>満員なのに乗り込もうとする人を押し出す</p></div></a>
+<a class="game" href="games/hikari-ojisan/"><img src="assets/hikari.webp" alt="光のぶつかりおじさん"><div><b>光のぶつかりおじさん</b><p>一般客を避けてぶつかりおじさんにぶつかる</p></div></a>
+</div>
+<p class="note">完全無料、登録不要でブラウザですぐ遊べます。</p>
+
+<footer><a href="https://x.com/shigotodougubak">X @shigotodougubak</a><br><br>© しごと道具箱</footer>
+</main></html>
